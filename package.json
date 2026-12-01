@@ -2,6 +2,7 @@
   "name": "marketing-intelligence-agent",
   "version": "1.0.0",
   "description": "Marketing intelligence agent for a home furniture retailer (demo data)",
+  "license": "MIT",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
