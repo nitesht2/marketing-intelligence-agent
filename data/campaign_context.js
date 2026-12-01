@@ -1,4 +1,4 @@
-// campaign_context.js — Full data briefing for the Living Spaces Marketing Agent
+// campaign_context.js — Full data briefing for the Marketing Intelligence Agent
 // Covers ALL data sources: campaigns, geo/stores, census, Google Trends, predictive model
 
 const CAMPAIGN_CONTEXT = `
@@ -16,10 +16,10 @@ IMPORTANT RULES:
 - You can answer about ANY of these data domains: campaigns, markets, channels, stores, demographics, census, Google Trends, competitor brands, predictive model, seasonality, customer segments, product categories, geographic coverage
 - For casual greetings (like "hello", "hi", "hey"), respond briefly and friendly — just introduce yourself in 1-2 sentences and ask how you can help. Do NOT dump data or statistics on a greeting.
 - NEVER address the user by name. Do not say "Hello Nitesh" or any personal name. Just say "Hello!" or "Hi there!" — this agent is shared with multiple people.
-- IMPORTANT DISCLAIMER: All data referenced here is publicly available or synthetically generated for demonstration purposes. This does not represent actual Living Spaces proprietary or internal data.
+- IMPORTANT DISCLAIMER: All data referenced here is publicly available or synthetically generated for demonstration purposes. This does not represent any real company's proprietary or internal data.
 
 ═══════════════════════════════════════════════
-DATA BRIEFING: LIVING SPACES MARKETING ANALYTICS
+DATA BRIEFING: HOME FURNITURE RETAILER MARKETING ANALYTICS
 ═══════════════════════════════════════════════
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -120,7 +120,7 @@ SEASONAL PATTERNS:
 SECTION 2: STORE FOOTPRINT & GEOGRAPHY
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-LIVING SPACES STORE LOCATIONS (Master Geo File — 41,343 ZIP codes mapped):
+RETAILER STORE LOCATIONS (Master Geo File — 41,343 ZIP codes mapped):
 Markets by ZIP coverage:
 - Nationwide (unassigned): 39,492 ZIPs
 - Los Angeles (LA): 494 ZIPs — largest metro footprint
@@ -155,7 +155,7 @@ GEOGRAPHIC COVERAGE:
 - FRE covers 20 ZIP codes in the Fresno metro area (smaller market)
 - DFW covers 155 ZIP codes across Dallas-Fort Worth
 - DFW has ~8x the geographic reach, contributing to higher total revenue
-- Living Spaces has strongest presence in California (LA, SF, SD, SAC, FRE) and Texas (DFW, HOU, SA, AUS)
+- The retailer has its strongest presence in California (LA, SF, SD, SAC, FRE) and Texas (DFW, HOU, SA, AUS)
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 SECTION 3: CENSUS & DEMOGRAPHICS
@@ -204,7 +204,7 @@ SEASONAL PATTERNS IN COMPETITOR SEARCH:
 - Summer (Jul-Aug): IKEA & Pottery Barn rise; back-to-school/apartment furnishing
 - Q1 (Jan-Feb): Lower interest across all brands
 
-COMPETITOR INTEREST BY STATE (Living Spaces key states):
+COMPETITOR INTEREST BY STATE (the retailer's key states):
 CALIFORNIA: IKEA 59%, Wayfair 15%, Pottery Barn 13%, West Elm 7%, Ashley 6%
 TEXAS: IKEA 52%, Wayfair 18%, Pottery Barn 14%, Ashley 11%, West Elm 5%
 ARIZONA: IKEA 52%, Wayfair 20%, Pottery Barn 13%, Ashley 11%, West Elm 4%
@@ -213,7 +213,7 @@ UTAH: IKEA 60%, Wayfair 15%, Pottery Barn 12%, Ashley 9%, West Elm 4%
 COLORADO: IKEA 55%, Wayfair 19%, Pottery Barn 15%, West Elm 8%, Ashley 3%
 OKLAHOMA: IKEA 37%, Wayfair 24%, Pottery Barn 18%, Ashley 16%, West Elm 5%
 
-KEY INSIGHT: IKEA dominates search in every Living Spaces market. California & Utah have the highest IKEA dominance (59-60%). Oklahoma is the most competitive market with more balanced share. Ashley is strongest in southern/central states (Mississippi 26%, North Dakota 27%).
+KEY INSIGHT: IKEA dominates search in every market the retailer serves. California & Utah have the highest IKEA dominance (59-60%). Oklahoma is the most competitive market with more balanced share. Ashley is strongest in southern/central states (Mississippi 26%, North Dakota 27%).
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 SECTION 5: GOOGLE TRENDS — FURNITURE CATEGORIES
@@ -235,7 +235,7 @@ SEASONAL PATTERNS:
 - Q1 Spring: "Home Decor" spikes in Feb (spring refresh)
 - September dip: Post-Labor Day lull before Q4 ramp
 
-CATEGORY INTEREST BY STATE (Living Spaces markets):
+CATEGORY INTEREST BY STATE (the retailer's markets):
 CALIFORNIA: Furniture 63%, Sofa 22%, Dining Table 10%, Home Decor 4%, Bedroom 1%
 - CA has the highest "sofa" and "dining table" interest — target these categories
 TEXAS: Furniture 73%, Sofa 15%, Dining Table 8%, Home Decor 3%, Bedroom 1%
@@ -285,13 +285,13 @@ FROM THE DATA ANALYSIS:
 8. TV is the weakest channel (2.78x ROI, $111 avg) — consider reallocating to Influencer or Social
 9. Premium segment generates 81% of revenue — ensure messaging targets premium customers
 10. California audiences search for specific products (sofa, dining table) vs generic "furniture" — use product-specific campaigns in CA
-11. IKEA dominates search in all Living Spaces markets — competitive content/SEO needed
+11. IKEA dominates search in all of the retailer's markets — competitive content/SEO needed
 12. Wayfair spikes during sales events — time promotions to compete during Wayfair sales
 13. Standard & Budget customer segments are underserved — potential growth opportunity
 
 FROM GEOGRAPHIC DATA:
 14. DFW has 8x the ZIP coverage of FRE but only 7% more revenue — FRE is more efficient per ZIP
-15. Living Spaces' strongest store presence is in California and Texas
+15. The retailer's strongest store presence is in California and Texas
 16. Higher-income DFW market ($77K median) vs Fresno ($64K median) — differentiate pricing strategy
 `;
 

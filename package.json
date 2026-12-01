@@ -1,7 +1,7 @@
 {
-  "name": "ls-campaign-agent",
+  "name": "marketing-intelligence-agent",
   "version": "1.0.0",
-  "description": "Living Spaces Campaign Intelligence Agent",
+  "description": "Marketing intelligence agent for a home furniture retailer (demo data)",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
